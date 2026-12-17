@@ -3,6 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090B18">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Business Buddy">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <title>Business Buddy</title>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -476,6 +484,7 @@ document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.tar
   const n='123456789'.indexOf(e.key);if(n>=0)go(NAV[n]);else if(e.code==='KeyN')A.nt();else if(e.code==='KeyM')go('mgr');else if(e.code==='KeyR')A.readPage();else if(e.code==='KeyS')A.stopRead();else if(e.code==='KeyT')A.th();else if(e.code==='KeyV')A.cv()});
 chrome();render();if(!P().welcomed)welcome();else tick();
 setInterval(tick,20000);
+if ('serviceWorker' in navigator) { window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js').catch(err => console.warn('PWA service worker registration failed:', err))); }
 </script>
 </body>
 </html>

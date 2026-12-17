@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Business Buddy – The Complete Virtual Manager",
+  "short_name": "Business Buddy",
+  "description": "Your virtual workspace to manage tasks, projects, clients, schedules and finances.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090B18",
+  "theme_color": "#090B18",
+  "lang": "en",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
