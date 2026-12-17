@@ -120,7 +120,6 @@ Business Buddy هو مساحة عمل وإدارة افتراضية تدعم ا�
 ## روابط المشروع
 
 - **العرض المباشر (Live Demo):** https://enasalshuaili.github.io/Business-Buddy/
-- **مستودع GitHub:** https://github.com/EnasAlshuaili/Business-Buddy
 
 ## المميزات الرئيسية
 
@@ -142,16 +141,16 @@ Business Buddy هو مساحة عمل وإدارة افتراضية تدعم ا�
 يمكن تثبيت Business Buddy على الأجهزة المحمولة المتوافقة واستخدامه بطريقة مشابهة للتطبيقات العادية.
 
 **أجهزة Android:**
-1. افتحي رابط العرض المباشر باستخدام Google Chrome.
-2. افتحي قائمة المتصفح.
-3. اختاري Install App أو Add to Home Screen.
-4. افتحي التطبيق من الشاشة الرئيسية.
+1. افتح رابط العرض المباشر باستخدام Google Chrome.
+2. افتح قائمة المتصفح.
+3. اختار Install App أو Add to Home Screen.
+4. افتح التطبيق من الشاشة الرئيسية.
 
 **أجهزة iPhone:**
-1. افتحي رابط العرض المباشر باستخدام Safari.
-2. اضغطي على زر المشاركة (Share).
-3. اختاري Add to Home Screen.
-4. اضغطي Add.
+1. افتح رابط العرض المباشر باستخدام Safari.
+2. اضغط على زر المشاركة (Share).
+3. اختار Add to Home Screen.
+4. اضغط Add.
 
 يعتمد التطبيق على ملف تعريف الويب (Web App Manifest) وService Worker لدعم التثبيت وتخزين بعض الموارد الأساسية.
 
@@ -159,11 +158,11 @@ Business Buddy هو مساحة عمل وإدارة افتراضية تدعم ا�
 
 يمكن تشغيل إضافة Business Buddy محليًا في متصفح Google Chrome:
 
-1. افتحي الرابط `chrome://extensions`.
-2. فعّلي Developer mode.
-3. اختاري Load unpacked.
-4. حددي مجلد المشروع الذي يحتوي على ملف `manifest.json`.
-5. اضغطي على أيقونة Business Buddy لفتح التطبيق.
+1. افتح الرابط `chrome://extensions`.
+2. فعّل Developer mode.
+3. اختار Load unpacked.
+4. حدد مجلد المشروع الذي يحتوي على ملف `manifest.json`.
+5. اضغط على أيقونة Business Buddy لفتح التطبيق.
 
 ## ملاحظات مهمة حول النسخة التجريبية
 
