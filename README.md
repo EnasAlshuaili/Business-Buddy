@@ -2,61 +2,92 @@
 
 **Your Personal & Business Manager**
 
-Business Buddy is a bilingual (Arabic/English) virtual management workspace for individuals, students, freelancers, entrepreneurs, and small-business owners. It brings everyday tasks, appointments, client follow-ups, basic finance records, reports, and simple rule-based automation into one interface.
+Business Buddy is a bilingual (Arabic/English) virtual management workspace designed for individuals, students, freelancers, entrepreneurs, and small-business owners. It brings everyday tasks, appointments, client follow-ups, basic financial records, reports, and simple rule-based automation into one easy-to-use platform.
 
-## Main features
+## Live Demo
+
+Try Business Buddy directly in your browser:
+
+**[Open Business Buddy — Live Demo](https://enasalshuaili.github.io/Business-Buddy/)**
+
+The application is also available as a Progressive Web App (PWA), allowing users to install it on supported mobile devices and use it like a regular app.
+
+## Main Features
 
 - Dashboard with a daily briefing and work overview
 - Work and project task management
 - Calendar events and in-app reminders
 - Virtual Manager with supported command parsing, action preview, and confirmation
-- Clients and follow-up tracking
+- Client management and follow-up tracking
 - Basic income, expense, and invoice records
 - Local When–If–Then automation rules
 - Reports and activity history
 - Arabic/English interface with RTL/LTR layout
 - Appearance options, adjustable text size, keyboard shortcuts, and built-in text-to-speech
 - Responsive layout for desktop, tablet, and mobile
+- PWA installation support
 
-## Run the web demo
+## Install as a Mobile App (PWA)
 
-Open `Live_Demo/index.html` in a modern browser, or deploy the **contents of the `Live_Demo` folder** to a static hosting service such as Netlify or Vercel. No build step is required.
+Business Buddy can be installed on supported mobile devices:
 
-## Install the Chrome extension locally
+**Android:**
+1. Open the Live Demo link in Google Chrome.
+2. Open the browser menu.
+3. Select **Install app** or **Add to Home Screen**.
+4. Open Business Buddy from your home screen.
+
+**iPhone:**
+1. Open the Live Demo link in Safari.
+2. Tap the Share button.
+3. Select **Add to Home Screen**.
+4. Tap **Add**.
+
+The app uses a web app manifest and a service worker to support installation and caching of essential resources.
+
+## Install the Chrome Extension Locally
 
 1. Open `chrome://extensions` in Google Chrome.
 2. Turn on **Developer mode**.
 3. Select **Load unpacked**.
-4. Choose the `Chrome_Extension` folder in this package.
+4. Choose the project folder containing `manifest.json`.
 5. Select the Business Buddy extension icon to open the app.
 
-## Project structure
+## Project Structure
+
+The current GitHub repository uses a flat file structure:
 
 ```text
-Business_Buddy_Submission/
-├── Chrome_Extension/
-│   ├── app.html
-│   ├── app.js
-│   ├── background.js
-│   ├── style.css
-│   ├── manifest.json
-│   └── icons/
-├── Live_Demo/
-│   └── index.html
-├── Source_Code/
-└── README.md
+Business-Buddy/
+├── index.html
+├── index-standalone.html
+├── app.html
+├── app.js
+├── style.css
+├── background.js
+├── manifest.json
+├── manifest.webmanifest
+├── service-worker.js
+├── icon-192.png
+├── icon-512.png
+├── icon16.png
+├── icon48.png
+├── icon128.png
+├── README.md
+└── PWA_SETUP_AR.md
 ```
 
-## Important prototype notes
+## Important Prototype Notes
 
-- This competition version is a front-end prototype built with HTML, CSS, and vanilla JavaScript; it does not require a backend.
+- This competition version is a front-end prototype built with HTML, CSS, and vanilla JavaScript. It does not require a backend.
 - The Virtual Manager uses a deterministic parser for a defined set of supported commands. It is **not** a general-purpose AI/LLM assistant.
 - Data is stored in the browser's LocalStorage. It is local to that browser/device and is not synchronized across users or devices. Do not enter sensitive real-world information.
-- Reminders and automation run locally while the app is open. They are not guaranteed to run after the page/browser is closed.
+- Reminders and automation run locally while the app is open. They are not guaranteed to run after the page or browser is closed.
 - Finance features are for manual record-keeping only; they do not connect to banks or process payments.
+- PWA offline support depends on previously cached resources. Some external resources or features may still require an internet connection.
 - External NVDA testing was reported successful for the tested English checks. Arabic NVDA voice output was not verified on the test machine; TalkBack was not tested.
 
-## Suggested demo flow
+## Suggested Demo Flow
 
 1. Open the app and complete the welcome guide.
 2. Switch between Arabic and English.
@@ -65,7 +96,12 @@ Business_Buddy_Submission/
 5. Create and run a local automation rule.
 6. Add a client and a finance record.
 7. Show the dashboard, reports, text-size controls, color modes, and Read Aloud feature.
+8. Demonstrate installing the PWA on a mobile device.
 
 ## Technology
 
-HTML5 · CSS3 · Vanilla JavaScript · LocalStorage · Web Speech API · Chrome Extension Manifest V3
+HTML5 · CSS3 · Vanilla JavaScript · LocalStorage · Web Speech API · Service Workers · Web App Manifest · Chrome Extension Manifest V3
+
+## Repository
+
+**Live Demo:** https://enasalshuaili.github.io/Business-Buddy/
